@@ -1505,6 +1505,16 @@ local options = {
         section = "options_experimental",
         type    = "separator",
     },
+    
+    {
+        key    	= "shieldsholdcharge",
+        name    = "Hold Shield Charge",
+        desc    = "Shields maintain current charge when disabled without consuming additional energy, until re-enabled",
+        type    = "bool",
+        hidden 	= false,
+        section = "options_experimental",
+        def     = false,
+    },
 
     {
         key 	= "proposed_unit_reworks",
